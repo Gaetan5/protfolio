@@ -14,6 +14,7 @@ import HeroBanner from '@/components/hero-banner';
 import ScrollProgress from '@/components/scroll-progress';
 import AnimatedBackground from '@/components/animated-background';
 import GlowCursor from '@/components/glow-cursor';
+import JsonLd from '@/components/json-ld';
 
 const sora = Sora({
   subsets: ['latin'],
@@ -39,7 +40,6 @@ export const metadata: Metadata = {
   },
   twitter: {
     ...defaultMeta.twitter,
-    images: [defaultMeta.twitter.image],
   },
 };
 
@@ -56,6 +56,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         className={`${sora.variable} font-Sora flex flex-col bg-gray-50 text-gray-950 dark:bg-transparent dark:text-gray-50 dark:text-opacity-90`}
         suppressHydrationWarning
       >
+        <JsonLd />
         <SkipToContent />
         <DebugManager />
         <Providers>

@@ -14,9 +14,18 @@ const CVDownload = React.memo(function CVDownload() {
   const [error, setError] = React.useState('');
 
   const handleDownloadCV = () => {
+    const cvPath =
+      locale === 'en'
+        ? '/gaetan_edouard_ekoro_software_engineer.pdf'
+        : '/gaetan_edouard_ekoro_software_engineer_fr.pdf';
+    const cvFileName =
+      locale === 'en'
+        ? 'Gaetan_Edouard_Ekoro_Software_Engineer_CV.pdf'
+        : 'Gaetan_Edouard_Ekoro_CV_FR.pdf';
+
     const link = document.createElement('a');
-    link.href = personalInfo.cvPath;
-    link.download = personalInfo.cvFileName;
+    link.href = cvPath;
+    link.download = cvFileName;
     link.target = '_blank';
     document.body.appendChild(link);
     link.click();

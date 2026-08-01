@@ -1,45 +1,11 @@
 'use client';
-import { SectionName } from '@/lib/types';
-import React, { useState, createContext, useContext, useMemo, useCallback } from 'react';
 
-type ActiveSectionContextProviderProps = {
-  children: React.ReactNode;
-};
+import React from 'react';
+import { useActiveSectionContext as useZustandActiveSection } from '@/lib/store';
 
-type ActiveSectionContextType = {
-  activeSection: SectionName;
-  setActiveSection: React.Dispatch<React.SetStateAction<SectionName>>;
-  timeOfLastClick: number;
-  setTimeOfLastClick: React.Dispatch<React.SetStateAction<number>>;
-};
-
-export const ActiveSectionContext = createContext<ActiveSectionContextType | null>(null);
-
-export default function ActiveSectionContextProvider({
-  children,
-}: ActiveSectionContextProviderProps) {
-  const [activeSection, setActiveSection] = useState<SectionName>('#home');
-  const [timeOfLastClick, setTimeOfLastClick] = useState(0);
-
-  const contextValue = useMemo(
-    () => ({
-      activeSection,
-      setActiveSection,
-      timeOfLastClick,
-      setTimeOfLastClick,
-    }),
-    [activeSection, timeOfLastClick],
-  );
-
-  return (
-    <ActiveSectionContext.Provider value={contextValue}>{children}</ActiveSectionContext.Provider>
-  );
+export default function ActiveSectionContextProvider({ children }: { children: React.ReactNode }) {
+  // Le provider devient un wrapper transparent puisque l'état est maintenant géré par Zustand
+  return <>{children}</>;
 }
 
-export function useActiveSectionContext() {
-  const context = useContext(ActiveSectionContext);
-  if (context === null) {
-    throw new Error('useActiveSectionContext must be used within an ActiveSectionContextProvider');
-  }
-  return context;
-}
+export const useActiveSectionContext = useZustandActiveSection;

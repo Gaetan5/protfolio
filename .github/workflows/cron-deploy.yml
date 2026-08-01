@@ -11,6 +11,11 @@ jobs:
     steps:
       - name: Trigger Render Deploy Hook
         env:
-          RENDER_DEPLOY_HOOK: "${{ secrets.RENDER_DEPLOY_HOOK }}"
+          RENDER_DEPLOY_HOOK: '${{ secrets.RENDER_DEPLOY_HOOK }}'
         run: |
-          curl -X POST "$RENDER_DEPLOY_HOOK"
+          if [ -n "$RENDER_DEPLOY_HOOK" ]; then
+            curl -X POST "$RENDER_DEPLOY_HOOK"
+            echo "Déploiement Render déclenché avec succès."
+          else
+            echo "Secret RENDER_DEPLOY_HOOK manquant, l'action est ignorée."
+          fi

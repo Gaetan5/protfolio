@@ -16,6 +16,7 @@ const HeroBanner = () => {
         alt="Hero Banner"
         fill
         priority
+        unoptimized
         className="object-cover"
       />
       <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/20 to-slate-900/10 flex flex-col items-center justify-center text-center px-4">

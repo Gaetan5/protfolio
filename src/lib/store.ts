@@ -1,26 +1,32 @@
 import { create } from 'zustand';
+import { SectionName } from '@/lib/types';
 
-// Définir le type de l'état
-interface State {
-  // theme: 'light' | 'dark'; // Exemple : thème clair/sombre
-  // toggleTheme: () => void;
-  activeSection: string; // Section active (exemple : "home", "about", etc.)
-  setActiveSection: (section: string) => void;
-  activeMenuItem: string; // Élément de menu actif
-  setActiveMenuItem: (menuItem: string) => void;
+interface ActiveSectionState {
+  activeSection: SectionName;
+  setActiveSection: (section: SectionName) => void;
+  timeOfLastClick: number;
+  setTimeOfLastClick: (time: number) => void;
 }
 
-// Créer le store Zustand
-const useMouveStore = create<State>((set) => ({
-  // theme: 'light',
-  // toggleTheme: () =>
-  //   set((state) => ({
-  //     theme: state.theme === 'light' ? 'dark' : 'light',
-  //   })),
-  activeSection: 'home',
+export const useActiveSectionStore = create<ActiveSectionState>((set) => ({
+  activeSection: '#home',
   setActiveSection: (section) => set({ activeSection: section }),
-  activeMenuItem: 'home', // Initialiser avec l'élément de menu par défaut
-  setActiveMenuItem: (menuItem) => set({ activeMenuItem: menuItem }),
+  timeOfLastClick: 0,
+  setTimeOfLastClick: (time) => set({ timeOfLastClick: time }),
 }));
 
-export default useMouveStore;
+export function useActiveSectionContext() {
+  const activeSection = useActiveSectionStore((state) => state.activeSection);
+  const setActiveSection = useActiveSectionStore((state) => state.setActiveSection);
+  const timeOfLastClick = useActiveSectionStore((state) => state.timeOfLastClick);
+  const setTimeOfLastClick = useActiveSectionStore((state) => state.setTimeOfLastClick);
+
+  return {
+    activeSection,
+    setActiveSection,
+    timeOfLastClick,
+    setTimeOfLastClick,
+  };
+}
+
+export default useActiveSectionStore;

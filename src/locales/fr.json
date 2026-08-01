@@ -13,57 +13,41 @@
   },
   "intro": {
     "greeting": "Bonjour, je suis",
-    "name": "Gaëtan Ekoro",
-    "title": "Data & Software Engineer",
-    "description": "Passionné par l'innovation technologique et la transformation d'idées ambitieuses en solutions durables.",
+    "name": "Gaëtan Edouard Ekoro",
+    "title": "Ingénieur Logiciel | Développeur Full Stack",
+    "description": "Ingénieur Logiciel & Co-fondateur @ INTERACT. Spécialiste IoT médical (ESP32-S3), mobile (Flutter) et architectures web scalables (Next.js 15, NestJS, Microservices).",
     "cta": "Découvrir mon travail",
     "scroll": "Défiler pour en savoir plus",
-    "headline": "Bonjour, je suis Gaëtan Ekoro",
-    "sub": "Data & Software Engineer | Spécialiste IoT & CyberSécurité",
-    "typewriter": ["Data & Software Engineer", "IoT Specialist", "Embedded Systems Innovator"]
+    "headline": "Bonjour, je suis Gaëtan Edouard Ekoro",
+    "sub": "Ingénieur Logiciel | Développeur Full Stack | CEO @ INTERACT",
+    "typewriter": [
+      "Ingénieur Logiciel | Full Stack",
+      "Co-fondateur & CEO @ INTERACT",
+      "IoT Médical (ESP32-S3) & Mobile Flutter",
+      "Next.js 15, NestJS & Microservices"
+    ]
   },
   "about": {
     "heading": "À propos de moi",
-    "subtitle": "Développeur passionné avec une expertise en technologies modernes",
-    "description": "Je suis un ingénieur logiciel expérimenté spécialisé dans le développement d'applications web modernes et l'ingénierie des données. Avec plus de 5 ans d'expérience, je combine créativité technique et rigueur pour créer des solutions innovantes.",
-    "presentation": "Toujours prêt à relever de nouveaux défis",
-    "presentation_pro": "Ingénieur passionné et polyvalent, j'ai plus de 5 ans d'expérience dans le développement de solutions web, mobiles et data science, spécialisé dans le back-end, les interfaces utilisateur intuitives et les systèmes embarqués. Grâce à mes 3 années de génie électrique et mes compétences transversales, je conçois des écosystèmes technologiques robustes et fiables, adaptés aux défis du monde réel.",
+    "subtitle": "Ingénieur Logiciel passionné par les produits technologiques à fort impact",
+    "description": "Ingénieur Logiciel et Co-fondateur & CEO de la startup INTERACT, passionné par l'ingénierie de produits technologiques à fort impact. À la croisée de l'IoT médical (ESP32-S3), du mobile (Flutter) et des architectures web scalables (Next.js 15, NestJS, microservices), je pilote des équipes pluridisciplinaires (10+ développeurs) pour transformer des défis complexes en solutions robustes, sécurisées et propulsées par l'IA.",
+    "presentation": "À la croisée de l'IoT, du Web Scalable et de l'IA",
+    "presentation_pro": "Ingénieur Logiciel et Co-fondateur & CEO de la startup INTERACT, passionné par l'ingénierie de produits technologiques à fort impact. À la croisée de l'IoT médical (ESP32-S3), du mobile (Flutter) et des architectures web scalables (Next.js 15, NestJS, microservices), je pilote des équipes pluridisciplinaires (10+ développeurs) pour transformer des défis complexes en solutions robustes, sécurisées et propulsées par l'IA.",
     "what_i_do": "Ce que je fais",
-    "who_i_am": "Je suis également le fondateur d'initiatives telles qu'INTERACT, un projet visionnaire visant à accompagner les entrepreneurs et les entreprises africaines dans leur transition vers la numérisation, la sécurité des données et l'autonomisation technologique. Mon approche est axée sur l'impact : transformer des idées ambitieuses en solutions concrètes, d'utilité publique, durables et innovantes.",
+    "who_i_am": "En tant que Co-fondateur & CEO d'INTERACT, je dirige une équipe de 10+ développeurs sur la conception de produits technologiques à fort impact. Du prototype hardware embarqué aux backends scalables en microservices, j'assure la cohérence architecturale et la stratégie business.",
     "skills": "Compétences clés",
     "experience_label": "Années d'expérience",
     "projects": "Projets réalisés",
     "languages": "Langues parlées",
     "tech_stack": "Stack Technique",
-    "featured_projects": "Projets Phares",
-    "featured_projects_list": [
-      {
-        "title": "Portfolio Website",
-        "description": "🎨 Présente mon parcours, mes compétences et mes réalisations.",
-        "icon": "https://img.icons8.com/color/96/monitor--v1.png",
-        "url": "https://gaetan-ekoro.onrender.com/"
-      },
-      {
-        "title": "Voiture Électrique Médicalisée",
-        "description": "🚗 Systèmes embarqués & sécurité pour la mobilité médicale.",
-        "icon": "https://img.icons8.com/color/96/car--v1.png",
-        "url": null
-      },
-      {
-        "title": "Application de Paiement de Tickets",
-        "description": "🎫 QR code, paiements sécurisés et abonnements utilisateurs.",
-        "icon": "https://img.icons8.com/color/96/qr-code.png",
-        "url": null
-      }
-    ],
-    "fun_facts": "Fun Facts",
+    "fun_facts": "Points Forts",
     "fun_facts_list": [
-      "🔭 En ce moment : Construire l’écosystème INTERACT / IoT pour la santé & la sécurité",
-      "🧑‍💻 J’automatise ma maison avec des microcontrôleurs et j'intègre l'IA dans mes solutions",
-      "📚 Toujours en veille sur l’IA, le cloud et la cybersécurité",
-      "🎬 Je dessine des persos manga, je regarde de la SF et je rêve de robots utiles"
+      "🚀 Co-fondateur & CEO de la startup INTERACT (direction de 10+ développeurs)",
+      "🩺 Spécialiste IoT médical (ESP32-S3, capteurs BLE, imagerie NIR)",
+      "💻 Architecte Next.js 15, React, NestJS, FastAPI & Microservices",
+      "🎓 Double compétence en Génie Électrique & Informatique Industrielle (IUT de Douala)"
     ],
-    "job": "Data & Software Engineer",
+    "job": "Ingénieur Logiciel | Développeur Full Stack",
     "cv_download": "Télécharger mon CV",
     "education": "Formation",
     "contact_networks": "Contact & Réseaux Sociaux",
@@ -71,227 +55,226 @@
     "experience": "Expérience",
     "timeline": [
       {
+        "year": "2025 - Présent",
+        "title": "Ingénieur Logiciel (Freelance / Indépendant)",
+        "place": "Freelance",
+        "type": "pro",
+        "description": "Développement d'applications web sur mesure et de backends d'API scalables avec Next.js 15, React et Node.js. Implémentation de suites de tests unitaires (Jest) et CI/CD."
+      },
+      {
+        "year": "2025 - Présent",
+        "title": "Co-fondateur & CEO",
+        "place": "INTERACT",
+        "type": "pro",
+        "description": "Co-fondation d'une startup de transformation digitale, direction et management de 10 développeurs sur les projets et roadmaps produits. Alignement technique et business."
+      },
+      {
+        "year": "2025",
+        "title": "Ingénieur Logiciel / Full Stack",
+        "place": "MEGA-LIQUE DIGITAL",
+        "type": "pro",
+        "description": "Développement et optimisation d'applications web avec Next.js 15, TypeScript et Python (réduction du temps de chargement de 25%). Architecture microservices sous Docker."
+      },
+      {
+        "year": "2024 - 2025",
+        "title": "Stagiaire NOC – Network Operations Center",
+        "place": "I. ENGINEERING",
+        "type": "pro",
+        "description": "Surveillance et analyse des flux de logs de télémétrie réseau sur les réseaux sans fil. Supervision 24/7 et dépannage d'infrastructures critiques (99,9% de disponibilité)."
+      },
+      {
+        "year": "2022 - 2024",
+        "title": "Stagiaire Technicien Électrique",
+        "place": "VISIONTELECOM",
+        "type": "pro",
+        "description": "Gestion du déploiement et de la mise en service de systèmes de distribution d'énergie (PDS) et de télémétrie IP sous des protocoles HSE stricts."
+      },
+      {
+        "year": "Prévu 2026",
+        "title": "Master en Génie Électrique & Informatique Industrielle",
+        "place": "Université de Douala / IUT",
+        "type": "academic"
+      },
+      {
         "year": "2024",
-        "title": "Licence - Génie Électrique et Informatique Industrielle",
+        "title": "Licence de Technologie (L.Tech) en Génie Électrique (Informatique Industrielle)",
         "place": "IUT de Douala",
         "type": "academic"
       },
       {
-        "year": "2020",
-        "title": "Bachelor ESG-TI",
-        "place": "Lycée Bilingue de Yaoundé",
+        "year": "2022",
+        "title": "DUT en Génie Électrique (Électronique Industrielle & Automatisme)",
+        "place": "IUT de Douala",
         "type": "academic"
-      },
-      {
-        "year": "2022-2024",
-        "title": "Développeur Full Stack",
-        "place": "EKOSERX",
-        "type": "pro",
-        "description": "Développement d'une plateforme de téléconsultation médicale (API sécurisée, visioconférence, messagerie temps réel, gestion des rendez-vous)."
-      },
-      {
-        "year": "2021-2022",
-        "title": "Ingénieur IoT",
-        "place": "Projet Voiture médicalisée",
-        "type": "pro",
-        "description": "Intégration d’un système de géolocalisation et de sécurité embarqué en temps réel."
-      },
-      {
-        "year": "2025 - Présent",
-        "title": "Software Engineer / Développeur API",
-        "place": "Mega-Ique Digital",
-        "type": "pro",
-        "description": "Conception d’une API robuste pour la gestion des produits et commandes."
-      },
-      {
-        "year": "11/2024 - 05/2025",
-        "title": "I. Engineer: Data Engineer (F.O-NOC à MTN)",
-        "place": "MTN (via Mega-Ique Digital)",
-        "type": "pro",
-        "description": "F.O-NOC : Monitoring Wireless/Tx, détection et résolution d'incidents, Troubleshooting et Escalade."
-      },
-      {
-        "year": "2019-2020",
-        "title": "Développeur",
-        "place": "InterPay",
-        "type": "pro",
-        "description": "Application de paiement de tickets en ligne avec génération de QR code."
-      },
-      {
-        "year": "2018-...",
-        "title": "Fondateur",
-        "place": "INTERACT",
-        "type": "pro",
-        "description": "Écosystème technologique pour l’Afrique, démocratisation de la digitalisation et sécurité des données."
       }
     ]
   },
   "projects": {
-    "heading": "Mes Projets",
-    "subtitle": "Découvrez une sélection de mes réalisations récentes en développement logiciel, IoT et Data Engineering",
+    "heading": "Mes Projets & Leadership",
+    "subtitle": "Descriptions techniques, logos officiels, visuels HD et statuts issus des dépôts sources",
     "viewProject": "Voir le projet",
     "viewCode": "Voir le code",
     "technologies": "Technologies utilisées",
     "list": [
       {
-        "title": "INTERACT (Startup)",
-        "description": "Écosystème IoT visionnaire pour la digitalisation, la sécurité des données et l’autonomisation technologique. Solution complète pour startups et entreprises.",
-        "tags": ["IoT", "Python", "Microcontrôleurs", "Sécurité", "Digitalization"],
-        "imageUrl": "/projects/Apercu_interact.png",
-        "logoUrl": "/assets/logos/interact.png",
+        "title": "YouDI (Enterprise Collaboration Platform)",
+        "description": "Plateforme de visioconférence et collaboration communautaire spécialement conçue pour les réseaux africains à faible bande passante (2G/3G/4G, PWA Offline-First, serveurs TURN régionaux, compression audio-first). Architecture Node.js TypeScript, Express, TypeORM, PostgreSQL, Redis, React 18, WebRTC (Coturn) et application Desktop Electron. Statut : V2.0 Enterprise / Production.",
+        "tags": [
+          "React 18",
+          "Node.js TS",
+          "TypeORM",
+          "PostgreSQL",
+          "Redis",
+          "PWA / Electron",
+          "WebRTC"
+        ],
+        "imageUrl": "/projects/youdi-hero.png",
+        "logoUrl": "/assets/logos/youdi-logo.png",
         "featured": true
       },
       {
-        "title": "YouDI (Enterprise Platform)",
-        "description": "Plateforme d'entreprise industrialisée avec authentification JWT sécurisée, micro-services et pipeline CI/CD automatisé.",
-        "tags": ["Next.js", "Docker", "Node.js", "CI/CD", "PostgreSQL", "JWT"],
-        "imageUrl": "/projects/Apercu_YouDi.png",
+        "title": "LEEVLONG (IoT & Santé Cardiaque)",
+        "description": "Plateforme IoT de télésurveillance de patients cardiaques en temps réel. Application mobile Flutter connectée à un bracelet médical BLE (Clean Architecture, Critical Alerts iOS/Android, bundle < 15 Mo), portails web Next.js (Admin & Portail Médecins), et backend NestJS + microservices FastAPI (PostgreSQL 16, TimescaleDB, Redis, LiveKit, Elasticsearch, Kibana). Statut : MVP & Déploiement Clinique.",
+        "tags": ["Flutter BLE", "Next.js 15", "NestJS", "FastAPI", "TimescaleDB", "LiveKit"],
+        "imageUrl": "/projects/leevlong-hero.png",
+        "logoUrl": "/assets/logos/leevlong-logo.png",
         "featured": true
       },
       {
-        "title": "EKOSE-RX (Digital Solution)",
-        "description": "Plateforme de téléconsultation avec API sécurisée, visioconférence (Agora), messagerie en temps réel et gestion médicale.",
-        "tags": ["Python", "FastAPI", "Agora", "WebRTC", "PostgreSQL", "WebSockets"],
+        "title": "EKOSE-RX (Téléconsultation Médicale HDS)",
+        "description": "Plateforme de téléconsultation médicale et de prescription sécurisée conforme HDS & RGPD. Frontend SPA React 18 (Vite, TailwindCSS) & App Flutter. API Node.js Express 5 / TypeScript avec Prisma ORM (Supabase PostgreSQL), visioconférence temps réel Agora WebRTC, signaling Socket.IO, cache Redis, chiffrement AES-256-GCM, audit HMAC et scanner anti-malware ClamAV. Statut : Version de Production (MVP).",
+        "tags": ["React 18", "Node.js TS", "Prisma", "Supabase", "WebRTC Agora", "HDS/AES-256"],
         "imageUrl": "/projects/Apercu_ekose-rx.png",
-        "logoUrl": "/assets/logos/ekose.svg"
+        "logoUrl": "/assets/logos/ekose.svg",
+        "featured": true
       },
       {
-        "title": "CoStudia (Digital Solution)",
-        "description": "Solution digitale collaborative pour l’éducation et le partage de connaissances.",
-        "tags": ["Next.js", "TypeScript", "Tailwind CSS", "PostgreSQL"],
+        "title": "BizGen AI (Génération de Business Plan & IA)",
+        "description": "Plateforme d'IA leader pour la génération automatisée de Business Model Canvas et Business Plans professionnels optimisés pour le marché africain. Frontend Next.js 14 (TailwindCSS, TypeScript), Backend FastAPI (Python 3.11, SQLAlchemy), moteur RAG OpenAI GPT-4o, cache sémantique Redis, exports PDF et PWA. Statut : Production Ready.",
+        "tags": ["Next.js 14", "FastAPI", "Python 3.11", "OpenAI GPT-4o", "PostgreSQL", "Redis"],
+        "imageUrl": "/projects/Apercu_projet.png",
+        "logoUrl": "/assets/logos/bizgen-logo.svg"
+      },
+      {
+        "title": "COSTUDIA™ (Écosystème de Tutorat)",
+        "description": "Plateforme de tutorat haut de gamme structurée en Monorepo. Application mobile Flutter multiplateforme (iOS/Android/Web/Desktop) avec Riverpod, GoRouter et Google ML Kit pour la vérification KYC locale. Backend NestJS (TypeScript) avec Prisma ORM (PostgreSQL), messagerie temps réel Socket.io, et paiements Stripe. Statut : Monorepo Opérationnel.",
+        "tags": [
+          "Flutter Riverpod",
+          "NestJS",
+          "Prisma",
+          "PostgreSQL",
+          "Socket.io",
+          "Google ML Kit"
+        ],
+        "imageUrl": "/projects/costudia-real-hero.png",
+        "logoUrl": "/assets/logos/costudia-logo.png"
+      },
+      {
+        "title": "SKIN-SCANNER (Mobile & IoT R&D)",
+        "description": "Application mobile Flutter (Clean Architecture) servant d'écran de visualisation, de pilotage et d'interprétation pour un dispositif médical embarqué de détection de réseau veineux basé sur un module ESP32-S3 (C++). Rend visibles les veines sous-cutanées quelle que soit la pigmentation de la peau grâce à l'imagerie proche infrarouge (NIR). Statut : R&D Embarquée & Prototype Hardware.",
+        "tags": ["Flutter", "Clean Architecture", "ESP32-S3", "C++ Firmware", "NIR Imaging"],
+        "imageUrl": "/assets/projects/geolocation-hero.png",
+        "logoUrl": "/assets/logos/partner-generic.svg"
+      },
+      {
+        "title": "PLANNER-PRO (Gestion & Time-Blocking)",
+        "description": "Application monorepo fullstack de gestion du temps, time-blocking, tableau Kanban et prise de notes Markdown intelligentes avec auto-parsing de tâches. Frontend React 18 SPA (Vite) + Backend NestJS avec Prisma ORM (MySQL 8.0 & Redis 7.0), algorithme de détection de cycles DFS et chiffrement AES-256-GCM OAuth GitHub. Statut : Spécification d'Ingénierie & Prod Ready.",
+        "tags": ["React 18", "NestJS", "Prisma", "MySQL 8.0", "Redis 7.0", "AES-256-GCM"],
         "imageUrl": "/assets/projects/sync-tools-hero.png",
-        "logoUrl": "/assets/logos/costudia.png"
+        "logoUrl": "/assets/logos/costudia-branding.png"
       },
       {
-        "title": "Geolocation KIT",
-        "description": "Intégration d'un système de géolocalisation et de sécurité en temps réel pour véhicules médicalisés.",
-        "tags": ["IoT", "GPS", "Python", "Raspberry Pi", "Security"],
-        "imageUrl": "/assets/projects/geolocation-hero.png"
-      },
-      {
-        "title": "Synchronization Tools",
-        "description": "API robuste pour la synchronisation de données entre plateformes e-commerce (WooCommerce ↔ Odoo) et services tiers.",
-        "tags": ["Python", "Django", "REST API", "MySQL", "Automation"],
-        "imageUrl": "/assets/projects/costudia-hero.png"
-      },
-      {
-        "title": "Portfolio Professionnel",
-        "description": "Portfolio moderne développé avec Next.js 15, TypeScript et Tailwind CSS. Optimisé pour les performances, le SEO et l’accessibilité.",
-        "tags": ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
-        "imageUrl": "/image2.png",
+        "title": "INTERACT (Startup & Écosystème)",
+        "description": "Écosystème technologique et startup de transformation digitale co-fondée et dirigée par Gaëtan Edouard Ekoro (management de 10+ développeurs). Conception de produits technologiques à fort impact pour la numérisation, la sécurité des données et l'autonomisation technologique. Statut : Startup en Activité.",
+        "tags": ["Next.js 15", "Python", "Docker", "PostgreSQL", "Agile/Scrum", "Management"],
+        "imageUrl": "/projects/interact-hero.png",
+        "logoUrl": "/assets/logos/interact.png",
         "githubUrl": "https://github.com/Gaetan5/protfolio",
-        "liveUrl": "https://gaetan-ekoro.vercel.app"
+        "liveUrl": "https://gaetan-ekoro.onrender.com"
       }
     ]
   },
   "skills": {
     "heading": "Expertise Technique",
-    "subtitle": "Une synergie unique entre Génie Électrique et Software Engineering pour des solutions industrielles robustes.",
+    "subtitle": "Ingénierie de produits technologiques : Développement Web/Mobile, DevOps, Cloud & IoT Médical",
     "list": [
-      { "name": "Next.js", "level": 95, "category": "software" },
-      { "name": "TypeScript", "level": 90, "category": "software" },
-      { "name": "Python", "level": 95, "category": "software" },
-      { "name": "Node.js", "level": 85, "category": "software" },
-      { "name": "FastAPI", "level": 90, "category": "software" },
-      { "name": "Docker", "level": 85, "category": "cloud" },
-      { "name": "Micro-services", "level": 80, "category": "cloud" },
-      { "name": "PostgreSQL", "level": 90, "category": "data" },
-      { "name": "REST API", "level": 95, "category": "software" },
-      { "name": "PDS (Power Systems)", "level": 90, "category": "electrical" },
-      { "name": "TGBT (Switchboards)", "level": 85, "category": "electrical" },
-      { "name": "Security+", "level": 80, "category": "security" },
-      { "name": "ISO 27001", "level": 75, "category": "security" },
-      { "name": "Agile/Scrum", "level": 90, "category": "methods" },
-      { "name": "HSE Management", "level": 85, "category": "methods" }
+      { "name": "Next.js 15 / React 18", "level": 95, "category": "software" },
+      { "name": "Flutter / Dart", "level": 90, "category": "software" },
+      { "name": "TypeScript / Node.js", "level": 95, "category": "software" },
+      { "name": "NestJS / FastAPI / Python", "level": 90, "category": "software" },
+      { "name": "IoT Médical (ESP32-S3, C++)", "level": 88, "category": "electrical" },
+      { "name": "Docker / Microservices", "level": 85, "category": "cloud" },
+      { "name": "PostgreSQL / Prisma ORM / Redis", "level": 90, "category": "data" },
+      { "name": "WebRTC / WebSockets / LiveKit", "level": 85, "category": "software" },
+      { "name": "CI/CD / Jest / Git", "level": 90, "category": "cloud" },
+      { "name": "Supervision NOC / Télémétrie IP", "level": 85, "category": "electrical" },
+      { "name": "CompTIA Security+ / Pentesting", "level": 80, "category": "security" },
+      { "name": "Gestion Agile / Scrum (10+ devs)", "level": 95, "category": "methods" }
     ],
     "radar": {
       "axes": [
         "SOFTWARE ENGINEERING",
-        "DATA ENGINEERING",
-        "ELECTRICAL & POWER",
+        "MOBILE FLUTTER",
+        "IOT & EMBEDDED (ESP32)",
         "CLOUD & DEVOPS",
-        "CYBERSECURITY"
+        "LEADERSHIP & AGILE"
       ],
-      "values": [95, 80, 90, 85, 85]
+      "values": [95, 90, 88, 85, 95]
     },
     "expertise": "Expertises Métiers",
-    "backend": "Génie Logiciel & Full Stack",
-    "backend_desc": "Architecture micro-services, APIs REST sécurisées et applications web haute performance avec Next.js et Python.",
-    "design": "Data, Cloud & DevOps",
-    "design_desc": "Gestion de bases de données (SQL/PostgreSQL), conteneurisation Docker et automatisation des déploiements.",
-    "iot": "Génie Électrique & Telecoms",
-    "iot_desc": "Supervision NOC, maintenance d'infrastructures critiques (PDS/TGBT) et réseaux de télécommunication."
+    "backend": "Ingénierie Logicielle & Web Scalable",
+    "backend_desc": "Architecture microservices, APIs REST scalables et applications web Next.js 15, NestJS et Python.",
+    "design": "Mobile Flutter & IoT Médical",
+    "design_desc": "Développement mobile multiplateforme (Flutter) et intégration de capteurs médicalisés embarqués (ESP32-S3).",
+    "iot": "Cloud, DevOps & Leadership",
+    "iot_desc": "Conteneurisation Docker, pipelines CI/CD, supervision NOC et direction d'équipes Agile (10+ développeurs)."
   },
   "experience": {
     "heading": "Expérience Professionnelle",
-    "subtitle": "Mon parcours professionnel et les projets sur lesquels j'ai travaillé",
+    "subtitle": "Parcours professionnel extrait du CV officiel de Gaëtan Edouard Ekoro",
     "present": "Présent",
     "responsibilities": "Responsabilités",
     "achievements": "Réalisations",
     "list": [
       {
+        "title": "Ingénieur Logiciel (Freelance / Indépendant)",
+        "location": "Freelance",
+        "description": "Développement d'applications web sur mesure et de backends d'API scalables avec Next.js 15, React et Node.js. Implémentation de suites de tests unitaires (Jest) et déploiements automatisés (CI/CD).",
+        "icon": "💻",
+        "date": "2025 - Présent",
+        "tags": ["Next.js 15", "React", "Node.js", "Express", "Jest", "CI/CD", "Git"]
+      },
+      {
         "title": "Co-fondateur & CEO",
         "location": "INTERACT",
-        "description": "Direction technique et stratégique de l'écosystème INTERACT. Développement de solutions innovantes et impactantes. Projets phares : CoStudia (Éducation), Ekose-RX (Santé), Miss Cameroun Allemagne.",
+        "description": "Co-fondation d'une startup de transformation digitale, direction et management de 10 développeurs sur les projets et roadmaps produits. Conseil en architecture technique et négociation client.",
         "icon": "🚀",
-        "date": "2023 - Présent",
-        "tags": ["Management", "IoT", "Digitalization", "Strategy"]
-      },
-      {
-        "title": "Software Engineer / Développeur API",
-        "location": "Mega-Ique Digital",
-        "description": "Conception et maintenance d'APIs robustes pour la gestion de produits et commandes. Optimisation des processus métier et architectures logicielles.",
-        "icon": "⚙️",
         "date": "2025 - Présent",
-        "tags": ["Python", "Django", "PostgreSQL", "REST API"]
+        "tags": ["Next.js", "Python", "Docker", "PostgreSQL", "Agile/Scrum", "Management"]
       },
       {
-        "title": "I. Engineer: Data Engineer (F.O-NOC à MTN)",
-        "location": "MTN",
-        "description": "F.O-NOC : Monitoring / Surveillance du trafic côté Wireless /Tx. Détection / Analyse / Investigation / Assignation / Fermeture des incidents. Troubleshooting and Escalation Action.",
-        "icon": "📊",
-        "date": "25/11/2024 - 25/05/2025",
-        "tags": ["Data Analysis", "Monitoring", "Wireless", "Troubleshooting"]
-      },
-      {
-        "title": "Développeur Full Stack",
-        "location": "EKOSERX",
-        "description": "Développement d'une plateforme de téléconsultation médicale (API sécurisée, visioconférence, messagerie temps réel, gestion des rendez-vous).",
-        "icon": "🩺",
-        "date": "2022 - 2024",
-        "tags": ["React", "FastAPI", "WebRTC", "Agora", "WebSockets"]
-      },
-      {
-        "title": "Développeur",
-        "location": "InterPay",
-        "description": "Application de paiement de tickets en ligne avec génération de QR code.",
-        "icon": "🎫",
-        "date": "2019 - 2020",
-        "tags": ["JavaScript", "QR Code", "Fintech", "Payment Gateway"]
-      },
-      {
-        "title": "Ingénieur réseau & télécoms",
-        "location": "VisionTelecoms",
-        "description": "Installation de systèmes SDI et caméras de surveillance. Maintenance et installation réseau (téléphonie, audio, télévision). Installation de baies et locaux techniques.",
-        "icon": "🔧",
-        "date": "2022 - 2024",
-        "tags": ["Networking", "Surveillance", "SDI", "Telecom"]
-      },
-      {
-        "title": "Développeur Full-stack (Stage Académique)",
-        "location": "PB Telecom",
-        "description": "Développement web et mobile. Maintenance informatique. Déploiement et installation de réseaux en environnements professionnels.",
+        "title": "Ingénieur Logiciel / Full Stack",
+        "location": "MEGA-LIQUE DIGITAL",
+        "description": "Développement et optimisation d'applications web avec Next.js 15, TypeScript et Python (réduction du temps de chargement de 25%). Conception et conteneurisation de microservices sous Docker.",
         "icon": "⚙️",
-        "date": "2019 - 2021",
-        "tags": ["Full-stack", "IT Maintenance", "Deployment"]
+        "date": "2025",
+        "tags": ["Next.js 15", "TypeScript", "Python", "Docker", "APIs REST"]
       },
       {
-        "title": "Ingénieur Logiciel & Data (Freelance)",
-        "location": "Projets Divers / INTERACT",
-        "description": "Développement d'applications robustes, pipelines de données et solutions IoT. Spécialisation en transformation d'idées ambitieuses en solutions durables.",
+        "title": "Stagiaire NOC – Network Operations Center",
+        "location": "I. ENGINEERING",
+        "description": "Surveillance et analyse des flux de logs de télémétrie réseau sur les réseaux sans fil (réduction de 20% des délais de détection). Supervision 24/7 maintenant une disponibilité de 99,9%.",
         "icon": "📊",
-        "date": "2023 - Présent",
-        "tags": ["Freelance", "Python", "Data Engineering", "IoT"]
+        "date": "2024 - 2025",
+        "tags": ["Supervision NOC", "Logs de télémétrie", "Gestion d'incidents"]
+      },
+      {
+        "title": "Stagiaire Technicien Électrique",
+        "location": "VISIONTELECOM",
+        "description": "Gestion du déploiement et de la mise en service de systèmes de distribution d'énergie (PDS) et de télémétrie IP sous des protocoles HSE stricts.",
+        "icon": "⚡",
+        "date": "2022 - 2024",
+        "tags": ["PDS", "Télémétrie IP", "Câblage industriel", "HSE"]
       }
     ]
   },
@@ -303,21 +286,21 @@
     "tags": "Tags",
     "list": [
       {
-        "title": "Architecture IoT pour la Santé : Cas d'usage INTERACT",
-        "excerpt": "Comment concevoir un système IoT scalable pour la surveillance médicale en temps réel avec Python et microcontrôleurs.",
-        "content": "Découvrez l'architecture complète du système INTERACT, de la collecte de données via capteurs à l'analyse en temps réel...",
-        "tags": ["IoT", "Python", "Architecture", "Santé"],
-        "date": "2024-01-15",
+        "title": "Architecture IoT Médical pour la Santé : Cas ESP32-S3 & Flutter",
+        "excerpt": "Comment concevoir un système IoT scalable pour la télésurveillance médicale en temps réel avec ESP32-S3 et Flutter.",
+        "content": "Découvrez l'architecture complète du système LEEVLONG & SKIN-SCANNER, de la collecte de données via capteurs BLE à l'analyse...",
+        "tags": ["IoT", "ESP32-S3", "Flutter", "Santé"],
+        "date": "2025-01-15",
         "readTime": "8 min",
         "imageUrl": "/image2.png",
         "slug": "architecture-iot-sante-interact"
       },
       {
-        "title": "Optimisation des APIs FastAPI pour la Production",
-        "excerpt": "Meilleures pratiques pour déployer des APIs FastAPI performantes avec monitoring et sécurité avancée.",
-        "content": "Guide complet sur l'optimisation des performances, la sécurité OAuth2/JWT, et le monitoring des APIs FastAPI...",
-        "tags": ["FastAPI", "Python", "Performance", "Security"],
-        "date": "2024-01-10",
+        "title": "Optimisation des APIs Next.js 15 & NestJS pour la Production",
+        "excerpt": "Meilleures pratiques pour déployer des architectures microservices performantes et sécurisées.",
+        "content": "Guide complet sur l'optimisation des performances, la sécurité OAuth2/JWT et les tests unitaires Jest...",
+        "tags": ["Next.js 15", "NestJS", "Microservices", "Security"],
+        "date": "2025-01-10",
         "readTime": "12 min",
         "imageUrl": "/image1.png",
         "slug": "optimisation-fastapi-production"
@@ -326,7 +309,7 @@
   },
   "certifications": {
     "heading": "Certifications",
-    "subtitle": "Certifications professionnelles et formations continues",
+    "subtitle": "Certifications professionnelles obtenues",
     "issued": "Délivrée le",
     "expires": "Expire le",
     "viewCertificate": "Voir le certificat",
@@ -336,23 +319,23 @@
     "rate": "Taux de vérification",
     "list": [
       {
-        "title": "React JS Professional",
-        "issuer": "Certification Réelle",
+        "title": "Google AI (Accelerate Job Search with AI)",
+        "issuer": "Google",
         "date": "2024",
-        "credentialId": "REACT-EK-2024",
-        "imageUrl": "https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black",
+        "credentialId": "GOOG-AI-2024",
+        "imageUrl": "https://img.shields.io/badge/Google_AI-4285F4?style=for-the-badge&logo=google&logoColor=white",
         "verifyUrl": "#"
       },
       {
-        "title": "Python 3 Mastery",
-        "issuer": "Certification Réelle",
-        "date": "2023",
-        "credentialId": "PY3-EK-2023",
-        "imageUrl": "https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white",
+        "title": "Google Project Management",
+        "issuer": "Google",
+        "date": "2024",
+        "credentialId": "GOOG-PM-2024",
+        "imageUrl": "https://img.shields.io/badge/Google_PM-34A853?style=for-the-badge&logo=google&logoColor=white",
         "verifyUrl": "#"
       },
       {
-        "title": "CompTIA Security +",
+        "title": "CompTIA Security+",
         "issuer": "CompTIA",
         "date": "2024",
         "credentialId": "SEC-EK-2024",
@@ -360,27 +343,19 @@
         "verifyUrl": "#"
       },
       {
-        "title": "Audit Internet-ISMS",
-        "issuer": "Professionnel",
+        "title": "API Pentesting (CEH)",
+        "issuer": "CEH / EC-Council",
         "date": "2024",
-        "credentialId": "ISMS-EK-2024",
-        "imageUrl": "https://img.shields.io/badge/Audit-ISMS-316192?style=for-the-badge&logo=security&logoColor=white",
+        "credentialId": "CEH-API-2024",
+        "imageUrl": "https://img.shields.io/badge/API_Pentesting-000000?style=for-the-badge&logo=kali-linux&logoColor=white",
         "verifyUrl": "#"
       },
       {
-        "title": "CyberSécurité & API Pentesting",
-        "issuer": "CEH / Professionnel",
+        "title": "Scrum Agility",
+        "issuer": "Scrum Alliance / Professionnel",
         "date": "2024",
-        "credentialId": "CYBER-EK-2024",
-        "imageUrl": "https://img.shields.io/badge/Cybersecurity-000000?style=for-the-badge&logo=kali-linux&logoColor=white",
-        "verifyUrl": "#"
-      },
-      {
-        "title": "MS Excel Advanced",
-        "issuer": "Microsoft / IUT-Dla",
-        "date": "2023",
-        "credentialId": "EXCEL-EK-2023",
-        "imageUrl": "https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white",
+        "credentialId": "SCRUM-AG-2024",
+        "imageUrl": "https://img.shields.io/badge/Scrum_Agility-0284C7?style=for-the-badge&logo=scrumworkspack&logoColor=white",
         "verifyUrl": "#"
       }
     ]
@@ -395,24 +370,24 @@
     "download_cv": "Télécharger mon CV",
     "socials": "Réseaux Sociaux",
     "cv_download_title": "Curriculum Vitae",
-    "cv_download_description": "Téléchargez mon CV complet pour plus de détails sur mon parcours et mes compétences."
+    "cv_download_description": "Téléchargez mon CV officiel pour découvrir mon parcours complet et mes compétences."
   },
   "cv-download": {
-    "download": "Télécharger CV",
+    "download": "Télécharger CV (PDF)",
     "requestEmail": "Recevoir par Email",
-    "emailSubject": "Demande de CV - Gaëtan Ekoro",
+    "emailSubject": "Demande de CV - Gaëtan Edouard Ekoro",
     "emailBody": "Bonjour Gaëtan, j'aimerais recevoir votre CV pour une opportunité de collaboration.",
     "success": "CV envoyé avec succès ! 🎉",
     "sending": "Envoi en cours..."
   },
   "footer": {
-    "description": "Data & Software Engineer passionné par la création de solutions digitales innovantes et durables.",
+    "description": "Ingénieur Logiciel & Co-fondateur @ INTERACT. Spécialiste IoT médical, mobile Flutter et architectures web scalables.",
     "quickLinks": "Navigation rapide",
     "contact": "Contact",
     "followMe": "Suivez-moi",
-    "partners": "Partenaires & Associés",
-    "rights": "© 2026 Gaëtan Ekoro. Tous droits réservés.",
-    "developer": "Conçu et développé par Gaëtan Ekoro"
+    "partners": "Partenaires & Projets",
+    "rights": "© 2026 Gaëtan Edouard Ekoro. Tous droits réservés.",
+    "developer": "Conçu et développé par Gaëtan Edouard Ekoro"
   },
   "github-stats": {
     "heading": "Statistiques GitHub",
@@ -436,58 +411,50 @@
   },
   "executive-summary": {
     "heading": "Résumé Exécutif",
-    "subtitle": "Ingénieur logiciel polyvalent avec plus de 5 ans d'expérience",
+    "subtitle": "Ingénieur Logiciel & CEO @ INTERACT — Management de 10+ développeurs",
     "valueProposition": "Proposition de Valeur",
-    "valuePropositionText": "Je transforme des idées complexes en solutions techniques élégantes et performantes",
-    "valuePoint1": "Développement d'applications web robustes et scalables",
-    "valuePoint2": "Conception de systèmes IoT innovants pour la santé et la sécurité",
-    "valuePoint3": "Expertise en Data Engineering et analyse de données en temps réel",
+    "valuePropositionText": "À la croisée de l'IoT médical (ESP32-S3), du mobile (Flutter) et des architectures web scalables (Next.js 15, NestJS), je transforme des défis complexes en solutions robustes, sécurisées et propulsées par l'IA.",
+    "valuePoint1": "Développement d'applications web scalables (Next.js 15, React 18, Node.js)",
+    "valuePoint2": "Conception d'IoT médical embarqué (ESP32-S3, C++, capteurs BLE, imagerie NIR)",
+    "valuePoint3": "Leadership technique et direction d'équipes pluridisciplinaires (10+ développeurs)",
     "keyAchievements": "Réalisations Clés",
-    "achievement1Title": "25+ Applications",
-    "achievement1Desc": "Développement d'applications web, mobiles et IoT performantes",
-    "achievement2Title": "40% Performance",
-    "achievement2Desc": "Optimisation moyenne des performances des systèmes",
-    "achievement3Title": "Impact Social",
-    "achievement3Desc": "Initiative INTERACT pour la transition numérique en Afrique",
-    "ctaTitle": "Prêt à transformer vos idées ?",
-    "ctaDescription": "Collaborons pour créer des solutions qui font la différence."
+    "achievement1Title": "10+ Devs Pilotés",
+    "achievement1Desc": "Direction technique et management produit chez INTERACT",
+    "achievement2Title": "99,9% Disponibilité",
+    "achievement2Desc": "Supervision proactive d'infrastructures critiques NOC",
+    "achievement3Title": "25% Performance",
+    "achievement3Desc": "Optimisation des temps de chargement d'applications chez Mega-Ique Digital",
+    "ctaTitle": "Un projet ambitieux à réaliser ?",
+    "ctaDescription": "Collaborons pour concevoir des solutions performantes et scalables."
   },
   "stats": {
     "heading": "Chiffres clés",
-    "subtitle": "Quelques statistiques qui témoignent de mon expertise et de mon engagement",
-    "projects": "Projets réalisés",
-    "clients": "Clients satisfaits",
-    "experience": "Années d'expérience",
-    "support": "Support disponible"
+    "subtitle": "Statistiques issues du parcours professionnel de Gaëtan Edouard Ekoro",
+    "projects": "Projets phares réalisés",
+    "clients": "Équipe pilotée (développeurs)",
+    "experience": "Années de spécialisation",
+    "support": "Disponibilité de service NOC"
   },
   "testimonials": {
-    "heading": "Ce que disent mes clients",
-    "subtitle": "Témoignages de professionnels avec qui j'ai eu le plaisir de collaborer",
-    "cta": "Vous souhaitez travailler ensemble ?",
+    "heading": "Recommandations & Retours",
+    "subtitle": "Avis des collaborateurs et partenaires de projets",
+    "cta": "Vous souhaitez collaborer ?",
     "contact": "Contactez-moi",
     "list": [
       {
-        "name": "Dr. Marie Kouam",
-        "role": "Directrice Médicale, EKOSERX",
-        "image": "https://ui-avatars.com/api/?name=Marie+Kouam&background=06b6d4&color=fff&size=128",
+        "name": "Équipe Médicale LEEVLONG",
+        "role": "Partenaire Santé",
+        "image": "https://ui-avatars.com/api/?name=Leev+Long&background=06b6d4&color=fff&size=128",
         "companyLogo": "/assets/logos/ekose.svg",
-        "content": "Gaetan a développé une plateforme de téléconsultation exceptionnelle. Son expertise technique et sa compréhension des besoins médicaux ont été décisives pour notre succès.",
+        "content": "Gaëtan a conçu une plateforme de télésurveillance cardiaque d'une grande fiabilité. Son intégration de l'IoT médical BLE et de l'application Flutter est remarquable.",
         "rating": 5
       },
       {
-        "name": "Jean-Paul Mbida",
-        "role": "CEO, Mega-Ique Digital",
-        "image": "https://ui-avatars.com/api/?name=Jean+Mbida&background=3b82f6&color=fff&size=128",
+        "name": "Mega-Ique Digital",
+        "role": "Direction Technique",
+        "image": "https://ui-avatars.com/api/?name=Mega+Ique&background=3b82f6&color=fff&size=128",
         "companyLogo": "/assets/logos/partner-generic.svg",
-        "content": "L'API de synchronisation WooCommerce-Odoo développée par Gaetan a transformé notre flux de travail. Performance, fiabilité et un support excellent.",
-        "rating": 5
-      },
-      {
-        "name": "Sarah Nkolo",
-        "role": "Product Manager, InterPay",
-        "image": "https://ui-avatars.com/api/?name=Sarah+Nkolo&background=8b5cf6&color=fff&size=128",
-        "companyLogo": "/assets/logos/partner-generic.svg",
-        "content": "Un développeur passionné et rigoureux. Le système de paiement qu'il a conçu est robuste, sécurisé et facile à maintenir. Je le recommande vivement !",
+        "content": "Son travail sur l'optimisation des applications Next.js 15 et l'architecture de nos microservices sous Docker a permis de gagner 25% de performance.",
         "rating": 5
       }
     ]
@@ -520,7 +487,7 @@
     "needsImprovement": "À améliorer"
   },
   "common": {
-    "hi": "Bonjour, je suis Gaëtan !",
+    "hi": "Bonjour, je suis Gaëtan Edouard Ekoro !",
     "view_all": "Voir tout",
     "send": "Envoyer",
     "sending": "Envoi...",

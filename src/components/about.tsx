@@ -179,50 +179,6 @@ const About = React.memo(function About() {
           </div>
         </Section>
 
-        {/* Section projets phares */}
-        <Section title={'🚀 ' + t('about.featured_projects', locale)}>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            {((tr('about.featured_projects_list', locale) as any[]) || []).map(
-              (project: any, idx: number) => (
-                <div
-                  key={idx}
-                  className="flex items-center gap-6 p-4 rounded-2xl hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors group"
-                >
-                  <div className="w-16 h-16 shrink-0 rounded-2xl glass p-2 flex items-center justify-center group-hover:scale-110 transition-transform">
-                    <Image
-                      width={48}
-                      height={48}
-                      style={{ width: 'auto', height: 'auto' }}
-                      src={project.icon}
-                      alt={project.title}
-                      className="object-contain"
-                    />
-                  </div>
-                  <div className="flex flex-col">
-                    <b className="text-lg text-slate-900 dark:text-white">
-                      {project.url ? (
-                        <a
-                          href={project.url}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="hover:text-cyan-500 transition-colors"
-                        >
-                          {project.title}
-                        </a>
-                      ) : (
-                        project.title
-                      )}
-                    </b>
-                    <span className="text-sm text-slate-500 dark:text-slate-400 font-medium">
-                      {project.description}
-                    </span>
-                  </div>
-                </div>
-              ),
-            )}
-          </div>
-        </Section>
-
         {/* Section fun facts */}
         <Section title={'💡 ' + t('about.fun_facts', locale)}>
           <ul className="grid grid-cols-1 md:grid-cols-2 gap-4">

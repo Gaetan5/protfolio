@@ -13,57 +13,41 @@
   },
   "intro": {
     "greeting": "Hello, I'm",
-    "name": "Gaëtan Ekoro",
-    "title": "Data & Software Engineer",
-    "description": "Passionate about technological innovation and transforming ambitious ideas into sustainable solutions.",
+    "name": "Gaëtan Edouard Ekoro",
+    "title": "Software Engineer | Full Stack Developer",
+    "description": "Software Engineer & Co-founder @ INTERACT. Specialized in Medical IoT (ESP32-S3), Mobile (Flutter), and Scalable Web Architectures (Next.js 15, NestJS, Microservices).",
     "cta": "Discover my work",
     "scroll": "Scroll to learn more",
-    "headline": "Hello, I'm Gaëtan Ekoro",
-    "sub": "Data & Software Engineer | IoT & CyberSecurity Specialist",
-    "typewriter": ["Data & Software Engineer", "IoT Specialist", "Embedded Systems Innovator"]
+    "headline": "Hello, I'm Gaëtan Edouard Ekoro",
+    "sub": "Software Engineer | Full Stack Developer | CEO @ INTERACT",
+    "typewriter": [
+      "Software Engineer | Full Stack",
+      "Co-founder & CEO @ INTERACT",
+      "Medical IoT (ESP32-S3) & Flutter Mobile",
+      "Next.js 15, NestJS & Microservices"
+    ]
   },
   "about": {
     "heading": "About Me",
-    "subtitle": "Passionate developer with expertise in modern technologies",
-    "description": "I am an experienced software engineer specialized in modern web application development and data engineering. With over 5 years of experience, I combine technical creativity and rigor to create innovative solutions.",
-    "presentation": "Always ready to take on new challenges",
-    "presentation_pro": "As a passionate and versatile engineer, I have over 5 years of experience in developing web, mobile, and data science solutions, specializing in back-end, intuitive user interfaces, and embedded systems. Thanks to my 3 years of electrical engineering and my cross-functional skills, I design robust, reliable technological ecosystems that are tailored to real-world challenges.",
+    "subtitle": "Software Engineer passionate about building high-impact tech products",
+    "description": "Software Engineer and Co-founder & CEO of tech startup INTERACT, passionate about building high-impact tech products. At the intersection of medical IoT (ESP32-S3), mobile development (Flutter), and scalable web/cloud architectures (Next.js 15, NestJS, microservices), I lead cross-functional engineering teams (10+ devs) to transform complex challenges into robust, secure, and AI-powered solutions.",
+    "presentation": "At the intersection of Medical IoT, Scalable Web & AI",
+    "presentation_pro": "Software Engineer and Co-founder & CEO of tech startup INTERACT, passionate about building high-impact tech products. At the intersection of medical IoT (ESP32-S3), mobile development (Flutter), and scalable web/cloud architectures (Next.js 15, NestJS, microservices), I lead cross-functional engineering teams (10+ devs) to transform complex challenges into robust, secure, and AI-powered solutions.",
     "what_i_do": "What I Do",
-    "who_i_am": "I am also the founder of initiatives such as INTERACT, a visionary project aimed at supporting African entrepreneurs and businesses in their transition to digitalization, data security, and technological empowerment. My approach is impact-driven: transforming ambitious ideas into concrete, public-utility, sustainable, and innovative solutions.",
-    "skills": "Key skills",
+    "who_i_am": "As Co-founder & CEO of INTERACT, I lead a team of 10+ developers building high-impact tech products. From embedded hardware prototypes to scalable microservice backends, I ensure architectural consistency and technical-to-business alignment.",
+    "skills": "Key Skills",
     "experience_label": "Years of experience",
     "projects": "Completed projects",
     "languages": "Spoken languages",
     "tech_stack": "Tech Stack",
-    "featured_projects": "Featured Projects",
-    "featured_projects_list": [
-      {
-        "title": "Portfolio Website",
-        "description": "🎨 Showcases my background, skills and achievements.",
-        "icon": "https://img.icons8.com/color/96/monitor--v1.png",
-        "url": "https://gaetan-ekoro.onrender.com/"
-      },
-      {
-        "title": "Medicalized Electric Car",
-        "description": "🚗 Embedded systems & security for medical mobility.",
-        "icon": "https://img.icons8.com/color/96/car--v1.png",
-        "url": null
-      },
-      {
-        "title": "Online Ticket Payment App",
-        "description": "🎫 QR code, secure payments and user subscriptions.",
-        "icon": "https://img.icons8.com/color/96/qr-code.png",
-        "url": null
-      }
-    ],
-    "fun_facts": "Fun Facts",
+    "fun_facts": "Highlights",
     "fun_facts_list": [
-      "🔭 Currently: Building the INTERACT / IoT ecosystem for health & security",
-      "🧑‍💻 I automate my home with microcontrollers and integrate AI into my solutions",
-      "📚 Always learning about AI, Cloud, and Cybersecurity",
-      "🎬 I draw manga characters, watch Sci-Fi, and dream of useful robots"
+      "🚀 Co-founder & CEO of tech startup INTERACT (managing 10+ developers)",
+      "🩺 Medical IoT Specialist (ESP32-S3, BLE sensors, NIR imaging)",
+      "💻 Architect in Next.js 15, React, NestJS, FastAPI & Microservices",
+      "🎓 Dual background in Electrical Engineering & Industrial Computing (IUT of Douala)"
     ],
-    "job": "Data & Software Engineer",
+    "job": "Software Engineer | Full Stack Developer",
     "cv_download": "Download my CV",
     "education": "Education",
     "contact_networks": "Contact & Social Networks",
@@ -71,227 +55,226 @@
     "experience": "Experience",
     "timeline": [
       {
-        "year": "2024",
-        "title": "Bachelor's Degree - Electrical Engineering and Industrial Computing",
-        "place": "IUT of Douala",
-        "type": "academic"
-      },
-      {
-        "year": "2020",
-        "title": "Bachelor ESG-TI",
-        "place": "Bilingual High School of Yaoundé",
-        "type": "academic"
-      },
-      {
-        "year": "2022-2024",
-        "title": "Full Stack Developer",
-        "place": "EKOSERX",
+        "year": "2025 – Present",
+        "title": "Freelance Software Engineer",
+        "place": "Freelance",
         "type": "pro",
-        "description": "Development of a medical teleconsultation platform (secure API, videoconferencing, real-time messaging, appointment management)."
+        "description": "Developed custom web applications and scalable API backends using Next.js 15, React, and Node.js for corporate clients. Implemented unit testing (Jest) and automated CI/CD pipelines."
       },
       {
-        "year": "2021-2022",
-        "title": "IoT Engineer",
-        "place": "Medicalized Car Project",
-        "type": "pro",
-        "description": "Integration of a real-time embedded geolocation and security system."
-      },
-      {
-        "year": "2025 - Present",
-        "title": "Software Engineer / API Developer",
-        "place": "Mega-Ique Digital",
-        "type": "pro",
-        "description": "Design of a robust API for product and order management."
-      },
-      {
-        "year": "11/2024 - 05/2025",
-        "title": "I. Engineer: Data Engineer (F.O-NOC at MTN)",
-        "place": "MTN (via Mega-Ique Digital)",
-        "type": "pro",
-        "description": "F.O-NOC: Wireless/Tx monitoring, incident detection and resolution, Troubleshooting and Escalation."
-      },
-      {
-        "year": "2019-2020",
-        "title": "Developer",
-        "place": "InterPay",
-        "type": "pro",
-        "description": "Online ticket payment application with QR code generation."
-      },
-      {
-        "year": "2018-...",
-        "title": "Founder",
+        "year": "2025 – Present",
+        "title": "Co-founder & CEO",
         "place": "INTERACT",
         "type": "pro",
-        "description": "Technological ecosystem for Africa, democratization of digitalization and data security."
+        "description": "Co-founded a tech startup focused on digital transformation, managing a team of 10 developers across product roadmaps. Tech architecture advice and business alignment."
+      },
+      {
+        "year": "2025",
+        "title": "Software Engineer / Full Stack Developer",
+        "place": "MEGA-LIQUE DIGITAL",
+        "type": "pro",
+        "description": "Developed and optimized web applications using Next.js 15, TypeScript, and Python, reducing page load times by 25%. Designed and deployed microservices architectures with Docker."
+      },
+      {
+        "year": "2024 – 2025",
+        "title": "NOC Intern – Network Operations Center",
+        "place": "I. ENGINEERING",
+        "type": "pro",
+        "description": "Monitored and analyzed network telemetry log streams on wireless networks, reducing incident detection times by 20%. Performed 24/7 proactive supervision maintaining 99.9% availability."
+      },
+      {
+        "year": "2022 – 2024",
+        "title": "Electrical Technician Intern",
+        "place": "VISIONTELECOM",
+        "type": "pro",
+        "description": "Managed deployment and commissioning of Power Distribution Systems (PDS) and IP telemetry under strict HSE protocols."
+      },
+      {
+        "year": "Expected 2026",
+        "title": "Master's Degree in Electrical Engineering & Industrial Computing",
+        "place": "University of Douala / IUT",
+        "type": "academic"
+      },
+      {
+        "year": "2024",
+        "title": "Bachelor of Technology (B.Tech) in Electrical Engineering",
+        "place": "IUT of Douala – Industrial Computing Specialization",
+        "type": "academic"
+      },
+      {
+        "year": "2022",
+        "title": "Associate Degree (DUT) in Electrical Engineering",
+        "place": "IUT of Douala – Industrial Electronics and Automation",
+        "type": "academic"
       }
     ]
   },
   "projects": {
-    "heading": "My Projects",
-    "subtitle": "Discover a selection of my recent achievements in software development, IoT and Data Engineering",
+    "heading": "My Projects & Leadership",
+    "subtitle": "Exact technical descriptions, official logos, HD visuals, and status from project repositories",
     "viewProject": "View project",
     "viewCode": "View code",
     "technologies": "Technologies used",
     "list": [
       {
-        "title": "INTERACT (Startup)",
-        "description": "Visionary IoT ecosystem for digitalization, data security and technological empowerment. Complete solution for startups and businesses.",
-        "tags": ["IoT", "Python", "Microcontrollers", "Security", "Digitalization"],
-        "imageUrl": "/projects/Apercu_interact.png",
-        "logoUrl": "/assets/logos/interact.png",
+        "title": "YouDI (Enterprise Collaboration Platform)",
+        "description": "Videoconferencing and community collaboration platform specially designed for low-bandwidth African networks (2G/3G/4G detection, PWA Offline-First, regional TURN servers, audio-first compression). Node.js TypeScript architecture, Express, TypeORM, PostgreSQL, Redis, React 18, WebRTC (Coturn), and Electron Desktop App. Status: V2.0 Enterprise / Production.",
+        "tags": [
+          "React 18",
+          "Node.js TS",
+          "TypeORM",
+          "PostgreSQL",
+          "Redis",
+          "PWA / Electron",
+          "WebRTC"
+        ],
+        "imageUrl": "/projects/youdi-hero.png",
+        "logoUrl": "/assets/logos/youdi-logo.png",
         "featured": true
       },
       {
-        "title": "YouDI (Enterprise Platform)",
-        "description": "Industrialized enterprise platform with secure JWT authentication, microservices and automated CI/CD pipeline.",
-        "tags": ["Next.js", "Docker", "Node.js", "CI/CD", "PostgreSQL", "JWT"],
-        "imageUrl": "/projects/Apercu_YouDi.png",
+        "title": "LEEVLONG (IoT & Cardiac Health)",
+        "description": "Real-time cardiac telemonitoring IoT platform. Flutter mobile app connected to a medical BLE wristband (Clean Architecture, Critical Alerts iOS/Android, bundle < 15 MB), Next.js web portals (Admin & Doctors Portal), and NestJS + FastAPI microservices backend (PostgreSQL 16, TimescaleDB, Redis, LiveKit, Elasticsearch, Kibana). Status: MVP & Clinical Deployment.",
+        "tags": ["Flutter BLE", "Next.js 15", "NestJS", "FastAPI", "TimescaleDB", "LiveKit"],
+        "imageUrl": "/projects/leevlong-hero.png",
+        "logoUrl": "/assets/logos/leevlong-logo.png",
         "featured": true
       },
       {
-        "title": "EKOSE-RX (Digital Solution)",
-        "description": "Teleconsultation platform with secure API, videoconferencing (Agora), real-time messaging and medical management.",
-        "tags": ["Python", "FastAPI", "Agora", "WebRTC", "PostgreSQL", "WebSockets"],
+        "title": "EKOSE-RX (Telemedicine HDS)",
+        "description": "Healthcare teleconsultation and secure prescription platform compliant with HDS & GDPR. React 18 SPA (Vite, TailwindCSS) & Flutter App. Node.js Express 5 / TypeScript API with Prisma ORM (Supabase PostgreSQL), Agora WebRTC real-time video, Socket.IO signaling, Redis cache, AES-256-GCM encryption, HMAC audit, and ClamAV anti-malware. Status: Production Version (MVP).",
+        "tags": ["React 18", "Node.js TS", "Prisma", "Supabase", "WebRTC Agora", "HDS/AES-256"],
         "imageUrl": "/projects/Apercu_ekose-rx.png",
-        "logoUrl": "/assets/logos/ekose.svg"
+        "logoUrl": "/assets/logos/ekose.svg",
+        "featured": true
       },
       {
-        "title": "CoStudia (Digital Solution)",
-        "description": "Collaborative digital solution for education and knowledge sharing.",
-        "tags": ["Next.js", "TypeScript", "Tailwind CSS", "PostgreSQL"],
+        "title": "BizGen AI (Business Plan Generation & AI)",
+        "description": "Leading AI platform for automated generation of Business Model Canvas and professional Business Plans optimized for the African market. Next.js 14 Frontend (TailwindCSS, TypeScript), FastAPI Backend (Python 3.11, SQLAlchemy), OpenAI GPT-4o RAG-light engine, Redis semantic cache, PDF exports, and PWA. Status: Production Ready.",
+        "tags": ["Next.js 14", "FastAPI", "Python 3.11", "OpenAI GPT-4o", "PostgreSQL", "Redis"],
+        "imageUrl": "/projects/Apercu_projet.png",
+        "logoUrl": "/assets/logos/bizgen-logo.svg"
+      },
+      {
+        "title": "COSTUDIA™ (Tutoring Ecosystem)",
+        "description": "Premium Monorepo tutoring platform. Cross-platform Flutter mobile app (iOS/Android/Web/Desktop) with Riverpod, GoRouter, and Google ML Kit for local KYC verification. NestJS (TypeScript) backend with Prisma ORM (PostgreSQL), Socket.io real-time messaging, and Stripe payments. Status: Monorepo Operational.",
+        "tags": [
+          "Flutter Riverpod",
+          "NestJS",
+          "Prisma",
+          "PostgreSQL",
+          "Socket.io",
+          "Google ML Kit"
+        ],
+        "imageUrl": "/projects/costudia-real-hero.png",
+        "logoUrl": "/assets/logos/costudia-logo.png"
+      },
+      {
+        "title": "SKIN-SCANNER (Mobile & IoT R&D)",
+        "description": "Flutter mobile app (Clean Architecture) acting as visualization, control, and interpretation interface for an embedded medical device detecting subcutaneous vein networks powered by an ESP32-S3 module (C++). Makes subcutaneous veins visible regardless of skin pigmentation using Near-Infrared (NIR) imaging. Status: Embedded R&D & Hardware Prototype.",
+        "tags": ["Flutter", "Clean Architecture", "ESP32-S3", "C++ Firmware", "NIR Imaging"],
+        "imageUrl": "/assets/projects/geolocation-hero.png",
+        "logoUrl": "/assets/logos/partner-generic.svg"
+      },
+      {
+        "title": "PLANNER-PRO (Management & Time-Blocking)",
+        "description": "Fullstack monorepo application for time management, time-blocking, dynamic Kanban board, and smart Markdown note-taking with automated task parsing. React 18 SPA (Vite) + NestJS Backend with Prisma ORM (MySQL 8.0 & Redis 7.0), DFS cycle detection algorithm, and GitHub OAuth AES-256-GCM encryption. Status: Engineering Specification & Prod Ready.",
+        "tags": ["React 18", "NestJS", "Prisma", "MySQL 8.0", "Redis 7.0", "AES-256-GCM"],
         "imageUrl": "/assets/projects/sync-tools-hero.png",
-        "logoUrl": "/assets/logos/costudia.png"
+        "logoUrl": "/assets/logos/costudia-branding.png"
       },
       {
-        "title": "Geolocation KIT",
-        "description": "Integration of a real-time geolocation and security system for medical vehicles.",
-        "tags": ["IoT", "GPS", "Python", "Raspberry Pi", "Security"],
-        "imageUrl": "/assets/projects/geolocation-hero.png"
-      },
-      {
-        "title": "Synchronization Tools",
-        "description": "Robust API for data synchronization between e-commerce platforms (WooCommerce ↔ Odoo) and third-party services.",
-        "tags": ["Python", "Django", "REST API", "MySQL", "Automation"],
-        "imageUrl": "/assets/projects/costudia-hero.png"
-      },
-      {
-        "title": "Professional Portfolio",
-        "description": "Modern portfolio developed with Next.js 15, TypeScript and Tailwind CSS. Optimized for performance, SEO and accessibility.",
-        "tags": ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
-        "imageUrl": "/image2.png",
+        "title": "INTERACT (Startup & Ecosystem)",
+        "description": "Tech ecosystem & digital transformation startup co-founded and directed by Gaëtan Edouard Ekoro (managing 10+ developers). Engineering high-impact tech products for digitalization, data security, and technological empowerment. Status: Active Startup.",
+        "tags": ["Next.js 15", "Python", "Docker", "PostgreSQL", "Agile/Scrum", "Management"],
+        "imageUrl": "/projects/interact-hero.png",
+        "logoUrl": "/assets/logos/interact.png",
         "githubUrl": "https://github.com/Gaetan5/protfolio",
-        "liveUrl": "https://gaetan-ekoro.vercel.app"
+        "liveUrl": "https://gaetan-ekoro.onrender.com"
       }
     ]
   },
   "skills": {
     "heading": "Technical Expertise",
-    "subtitle": "A unique synergy between Electrical Engineering and Software Engineering for robust industrial solutions.",
+    "subtitle": "Tech Product Engineering: Web/Mobile Development, DevOps, Cloud & Medical IoT",
     "list": [
-      { "name": "Next.js", "level": 95, "category": "software" },
-      { "name": "TypeScript", "level": 90, "category": "software" },
-      { "name": "Python", "level": 95, "category": "software" },
-      { "name": "Node.js", "level": 85, "category": "software" },
-      { "name": "FastAPI", "level": 90, "category": "software" },
-      { "name": "Docker", "level": 85, "category": "cloud" },
-      { "name": "Micro-services", "level": 80, "category": "cloud" },
-      { "name": "PostgreSQL", "level": 90, "category": "data" },
-      { "name": "REST API", "level": 95, "category": "software" },
-      { "name": "PDS (Power Systems)", "level": 90, "category": "electrical" },
-      { "name": "TGBT (Switchboards)", "level": 85, "category": "electrical" },
-      { "name": "Security+", "level": 80, "category": "security" },
-      { "name": "ISO 27001", "level": 75, "category": "security" },
-      { "name": "Agile/Scrum", "level": 90, "category": "methods" },
-      { "name": "HSE Management", "level": 85, "category": "methods" }
+      { "name": "Next.js 15 / React 18", "level": 95, "category": "software" },
+      { "name": "Flutter / Dart", "level": 90, "category": "software" },
+      { "name": "TypeScript / Node.js", "level": 95, "category": "software" },
+      { "name": "NestJS / FastAPI / Python", "level": 90, "category": "software" },
+      { "name": "Medical IoT (ESP32-S3, C++)", "level": 88, "category": "electrical" },
+      { "name": "Docker / Microservices", "level": 85, "category": "cloud" },
+      { "name": "PostgreSQL / Prisma ORM / Redis", "level": 90, "category": "data" },
+      { "name": "WebRTC / WebSockets / LiveKit", "level": 85, "category": "software" },
+      { "name": "CI/CD / Jest / Git", "level": 90, "category": "cloud" },
+      { "name": "NOC Supervision / IP Telemetry", "level": 85, "category": "electrical" },
+      { "name": "CompTIA Security+ / Pentesting", "level": 80, "category": "security" },
+      { "name": "Agile / Scrum PM (10+ devs)", "level": 95, "category": "methods" }
     ],
     "radar": {
       "axes": [
         "SOFTWARE ENGINEERING",
-        "DATA ENGINEERING",
-        "ELECTRICAL & POWER",
+        "MOBILE FLUTTER",
+        "IOT & EMBEDDED (ESP32)",
         "CLOUD & DEVOPS",
-        "CYBERSECURITY"
+        "LEADERSHIP & AGILE"
       ],
-      "values": [95, 80, 90, 85, 85]
+      "values": [95, 90, 88, 85, 95]
     },
     "expertise": "Core Expertise",
-    "backend": "Software & Full Stack",
-    "backend_desc": "Microservices architecture, secure REST APIs, and high-performance web applications with Next.js and Python.",
-    "design": "Data, Cloud & DevOps",
-    "design_desc": "Database management (SQL/PostgreSQL), Docker containerization, and automated deployment pipelines.",
-    "iot": "Electrical & Telecoms",
-    "iot_desc": "NOC supervision, critical infrastructure maintenance (PDS/TGBT), and telecom networks."
+    "backend": "Software Engineering & Scalable Web",
+    "backend_desc": "Microservices architecture, scalable REST APIs, and Next.js 15, NestJS, and Python web applications.",
+    "design": "Flutter Mobile & Medical IoT",
+    "design_desc": "Cross-platform mobile development (Flutter) and embedded medical sensor integration (ESP32-S3).",
+    "iot": "Cloud, DevOps & Leadership",
+    "iot_desc": "Docker containerization, CI/CD pipelines, NOC supervision, and Agile team management (10+ developers)."
   },
   "experience": {
     "heading": "Professional Experience",
-    "subtitle": "My professional journey and the projects I've worked on",
+    "subtitle": "Professional journey from the official CV of Gaëtan Edouard Ekoro",
     "present": "Present",
     "responsibilities": "Responsibilities",
     "achievements": "Achievements",
     "list": [
       {
+        "title": "Freelance Software Engineer",
+        "location": "Freelance",
+        "description": "Developed custom web applications and scalable API backends using Next.js 15, React, and Node.js. Implemented unit testing suites (Jest) and automated CI/CD deployments.",
+        "icon": "💻",
+        "date": "2025 – Present",
+        "tags": ["Next.js 15", "React", "Node.js", "Express", "Jest", "CI/CD", "Git"]
+      },
+      {
         "title": "Co-founder & CEO",
         "location": "INTERACT",
-        "description": "Technical and strategic direction of the INTERACT ecosystem. Developing innovative and impactful solutions. Key projects: CoStudia (Education), Ekose-RX (Health), Miss Cameroun Allemagne.",
+        "description": "Co-founded a tech startup focused on digital transformation, managing a team of 10 developers across product roadmaps. Tech architecture advice and business alignment.",
         "icon": "🚀",
-        "date": "2023 - Present",
-        "tags": ["Management", "IoT", "Digitalization", "Strategy"]
+        "date": "2025 – Present",
+        "tags": ["Next.js", "Python", "Docker", "PostgreSQL", "Agile/Scrum", "Management"]
       },
       {
-        "title": "Software Engineer / API Developer",
-        "location": "Mega-Ique Digital",
-        "description": "Design and maintenance of robust APIs for product and order management. Optimization of business processes and software architectures.",
+        "title": "Software Engineer / Full Stack Developer",
+        "location": "MEGA-LIQUE DIGITAL",
+        "description": "Developed and optimized web applications using Next.js 15, TypeScript, and Python (reducing page load times by 25%). Designed and deployed microservices architectures with Docker.",
         "icon": "⚙️",
-        "date": "2025 - Present",
-        "tags": ["Python", "Django", "PostgreSQL", "REST API"]
+        "date": "2025",
+        "tags": ["Next.js 15", "TypeScript", "Python", "Docker", "REST APIs"]
       },
       {
-        "title": "I. Engineer: Data Engineer (F.O-NOC at MTN)",
-        "location": "MTN",
-        "description": "F.O-NOC: Monitoring / Surveillance of traffic on the Wireless /Tx side. Detection / Analysis / Investigation / Assignment / Closure of incidents. Troubleshooting and Escalation Action.",
+        "title": "NOC Intern – Network Operations Center",
+        "location": "I. ENGINEERING",
+        "description": "Monitored and analyzed network telemetry log streams on wireless networks (reducing incident detection times by 20%). Performed 24/7 proactive supervision maintaining 99.9% availability.",
         "icon": "📊",
-        "date": "25/11/2024 - 25/05/2025",
-        "tags": ["Data Analysis", "Monitoring", "Wireless", "Troubleshooting"]
+        "date": "2024 – 2025",
+        "tags": ["NOC Supervision", "Telemetry logs", "Incident Management"]
       },
       {
-        "title": "Full Stack Developer",
-        "location": "EKOSERX",
-        "description": "Development of a medical teleconsultation platform (secure API, videoconferencing, real-time messaging, appointment management).",
-        "icon": "🩺",
-        "date": "2022 - 2024",
-        "tags": ["React", "FastAPI", "WebRTC", "Agora", "WebSockets"]
-      },
-      {
-        "title": "Developer",
-        "location": "InterPay",
-        "description": "Online ticket payment application with QR code generation.",
-        "icon": "🎫",
-        "date": "2019 - 2020",
-        "tags": ["JavaScript", "QR Code", "Fintech", "Payment Gateway"]
-      },
-      {
-        "title": "Network & Telecoms Engineer",
-        "location": "VisionTelecoms",
-        "description": "Installation of SDI systems and surveillance cameras. Network maintenance and installation (telephony, audio, television). Installation of racks and technical rooms.",
-        "icon": "🔧",
-        "date": "2022 - 2024",
-        "tags": ["Networking", "Surveillance", "SDI", "Telecom"]
-      },
-      {
-        "title": "Full-stack Developer (Academic Internship)",
-        "location": "PB Telecom",
-        "description": "Web and mobile development. IT maintenance. Deployment and installation of networks in professional environments.",
-        "icon": "⚙️",
-        "date": "2019 - 2021",
-        "tags": ["Full-stack", "IT Maintenance", "Deployment"]
-      },
-      {
-        "title": "Software & Data Engineer (Freelance)",
-        "location": "Various Projects / INTERACT",
-        "description": "Development of robust applications, data pipelines and IoT solutions. Specialization in transforming ambitious ideas into sustainable solutions.",
-        "icon": "📊",
-        "date": "2023 - Present",
-        "tags": ["Freelance", "Python", "Data Engineering", "IoT"]
+        "title": "Electrical Technician Intern",
+        "location": "VISIONTELECOM",
+        "description": "Managed deployment and commissioning of Power Distribution Systems (PDS) and IP telemetry under strict HSE protocols.",
+        "icon": "⚡",
+        "date": "2022 – 2024",
+        "tags": ["PDS", "IP Telemetry", "Industrial Wiring", "HSE"]
       }
     ]
   },
@@ -303,21 +286,21 @@
     "tags": "Tags",
     "list": [
       {
-        "title": "IoT Architecture for Health: INTERACT Use Case",
-        "excerpt": "How to design a scalable IoT system for real-time medical monitoring with Python and microcontrollers.",
-        "content": "Discover the complete architecture of the INTERACT system, from data collection via sensors to real-time analysis...",
-        "tags": ["IoT", "Python", "Architecture", "Health"],
-        "date": "2024-01-15",
+        "title": "Medical IoT Architecture for Healthcare: ESP32-S3 & Flutter Case",
+        "excerpt": "How to design a scalable IoT system for real-time medical monitoring with ESP32-S3 and Flutter.",
+        "content": "Discover the complete architecture of the LEEVLONG & SKIN-SCANNER system, from BLE sensor data collection to real-time analysis...",
+        "tags": ["IoT", "ESP32-S3", "Flutter", "Healthcare"],
+        "date": "2025-01-15",
         "readTime": "8 min",
         "imageUrl": "/image2.png",
         "slug": "architecture-iot-sante-interact"
       },
       {
-        "title": "Optimizing FastAPI APIs for Production",
-        "excerpt": "Best practices for deploying high-performance FastAPI APIs with advanced monitoring and security.",
-        "content": "Complete guide on performance optimization, OAuth2/JWT security, and monitoring of FastAPI APIs...",
-        "tags": ["FastAPI", "Python", "Performance", "Security"],
-        "date": "2024-01-10",
+        "title": "Optimizing Next.js 15 & NestJS APIs for Production",
+        "excerpt": "Best practices for deploying high-performance microservices architectures securely.",
+        "content": "Complete guide on performance optimization, OAuth2/JWT security, and Jest unit testing...",
+        "tags": ["Next.js 15", "NestJS", "Microservices", "Security"],
+        "date": "2025-01-10",
         "readTime": "12 min",
         "imageUrl": "/image1.png",
         "slug": "optimisation-fastapi-production"
@@ -326,7 +309,7 @@
   },
   "certifications": {
     "heading": "Certifications",
-    "subtitle": "Professional certifications and continuing education",
+    "subtitle": "Professional certifications and credentials",
     "issued": "Issued on",
     "expires": "Expires on",
     "viewCertificate": "View certificate",
@@ -336,23 +319,23 @@
     "rate": "Verification rate",
     "list": [
       {
-        "title": "React JS Professional",
-        "issuer": "Real Certification",
+        "title": "Google AI (Accelerate Job Search with AI)",
+        "issuer": "Google",
         "date": "2024",
-        "credentialId": "REACT-EK-2024",
-        "imageUrl": "https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black",
+        "credentialId": "GOOG-AI-2024",
+        "imageUrl": "https://img.shields.io/badge/Google_AI-4285F4?style=for-the-badge&logo=google&logoColor=white",
         "verifyUrl": "#"
       },
       {
-        "title": "Python 3 Mastery",
-        "issuer": "Real Certification",
-        "date": "2023",
-        "credentialId": "PY3-EK-2023",
-        "imageUrl": "https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white",
+        "title": "Google Project Management",
+        "issuer": "Google",
+        "date": "2024",
+        "credentialId": "GOOG-PM-2024",
+        "imageUrl": "https://img.shields.io/badge/Google_PM-34A853?style=for-the-badge&logo=google&logoColor=white",
         "verifyUrl": "#"
       },
       {
-        "title": "CompTIA Security +",
+        "title": "CompTIA Security+",
         "issuer": "CompTIA",
         "date": "2024",
         "credentialId": "SEC-EK-2024",
@@ -360,27 +343,19 @@
         "verifyUrl": "#"
       },
       {
-        "title": "Audit Internet-ISMS",
-        "issuer": "Professional",
+        "title": "API Pentesting (CEH)",
+        "issuer": "CEH / EC-Council",
         "date": "2024",
-        "credentialId": "ISMS-EK-2024",
-        "imageUrl": "https://img.shields.io/badge/Audit-ISMS-316192?style=for-the-badge&logo=security&logoColor=white",
+        "credentialId": "CEH-API-2024",
+        "imageUrl": "https://img.shields.io/badge/API_Pentesting-000000?style=for-the-badge&logo=kali-linux&logoColor=white",
         "verifyUrl": "#"
       },
       {
-        "title": "Cybersecurity & API Pentesting",
-        "issuer": "CEH / Professional",
+        "title": "Scrum Agility",
+        "issuer": "Scrum Alliance / Professional",
         "date": "2024",
-        "credentialId": "CYBER-EK-2024",
-        "imageUrl": "https://img.shields.io/badge/Cybersecurity-000000?style=for-the-badge&logo=kali-linux&logoColor=white",
-        "verifyUrl": "#"
-      },
-      {
-        "title": "MS Excel Advanced",
-        "issuer": "Microsoft / IUT-Dla",
-        "date": "2023",
-        "credentialId": "EXCEL-EK-2023",
-        "imageUrl": "https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white",
+        "credentialId": "SCRUM-AG-2024",
+        "imageUrl": "https://img.shields.io/badge/Scrum_Agility-0284C7?style=for-the-badge&logo=scrumworkspack&logoColor=white",
         "verifyUrl": "#"
       }
     ]
@@ -395,28 +370,28 @@
     "download_cv": "Download my CV",
     "socials": "Social Networks",
     "cv_download_title": "Curriculum Vitae",
-    "cv_download_description": "Download my full CV for more details on my background and skills.",
+    "cv_download_description": "Download my official CV to discover my full journey and skills.",
     "send": "Send message",
     "sending": "Sending...",
     "success": "Message sent successfully!",
     "error": "Error sending message"
   },
   "cv-download": {
-    "download": "Download CV",
+    "download": "Download CV (PDF)",
     "requestEmail": "Request by Email",
-    "emailSubject": "CV Request - Gaëtan Ekoro",
+    "emailSubject": "CV Request - Gaëtan Edouard Ekoro",
     "emailBody": "Hi Gaëtan, I'd like to receive your CV for a potential collaboration opportunity.",
     "success": "CV sent successfully! 🎉",
     "sending": "Sending..."
   },
   "footer": {
-    "description": "Data & Software Engineer passionate about creating innovative and sustainable digital solutions.",
+    "description": "Software Engineer & Co-founder @ INTERACT. Specialized in Medical IoT, Flutter mobile, and scalable web architectures.",
     "quickLinks": "Quick Navigation",
     "contact": "Contact",
     "followMe": "Follow me",
-    "partners": "Partners & Associates",
-    "rights": "© 2026 Gaëtan Ekoro. All rights reserved.",
-    "developer": "Designed and developed by Gaëtan Ekoro"
+    "partners": "Partners & Projects",
+    "rights": "© 2026 Gaëtan Edouard Ekoro. All rights reserved.",
+    "developer": "Designed and developed by Gaëtan Edouard Ekoro"
   },
   "github-stats": {
     "heading": "GitHub Statistics",
@@ -440,58 +415,50 @@
   },
   "executive-summary": {
     "heading": "Executive Summary",
-    "subtitle": "Versatile software engineer with over 5 years of experience",
+    "subtitle": "Software Engineer & CEO @ INTERACT — Managing 10+ developers",
     "valueProposition": "Value Proposition",
-    "valuePropositionText": "I transform complex ideas into elegant and high-performance technical solutions",
-    "valuePoint1": "Development of robust and scalable web applications",
-    "valuePoint2": "Design of innovative IoT systems for health and security",
-    "valuePoint3": "Expertise in Data Engineering and real-time data analysis",
+    "valuePropositionText": "At the intersection of medical IoT (ESP32-S3), mobile (Flutter), and scalable web architectures (Next.js 15, NestJS), I transform complex challenges into robust, secure, and AI-powered solutions.",
+    "valuePoint1": "Development of scalable web applications (Next.js 15, React 18, Node.js)",
+    "valuePoint2": "Design of embedded medical IoT (ESP32-S3, C++, BLE sensors, NIR imaging)",
+    "valuePoint3": "Technical leadership and management of cross-functional teams (10+ developers)",
     "keyAchievements": "Key Achievements",
-    "achievement1Title": "25+ Applications",
-    "achievement1Desc": "Development of high-performance web, mobile and IoT applications",
-    "achievement2Title": "40% Performance",
-    "achievement2Desc": "Average system performance optimization",
-    "achievement3Title": "Social Impact",
-    "achievement3Desc": "INTERACT Initiative for digital transition in Africa",
-    "ctaTitle": "Ready to transform your ideas?",
-    "ctaDescription": "Let's collaborate to create solutions that make a difference."
+    "achievement1Title": "10+ Devs Led",
+    "achievement1Desc": "Technical leadership and product management at INTERACT",
+    "achievement2Title": "99.9% Uptime",
+    "achievement2Desc": "Proactive supervision of NOC critical infrastructure",
+    "achievement3Title": "25% Performance",
+    "achievement3Desc": "Application load time optimization at Mega-Ique Digital",
+    "ctaTitle": "Have an ambitious project in mind?",
+    "ctaDescription": "Let's collaborate to build high-performance and scalable solutions."
   },
   "stats": {
     "heading": "Key Numbers",
-    "subtitle": "Some statistics that demonstrate my expertise and commitment",
-    "projects": "Projects completed",
-    "clients": "Happy clients",
-    "experience": "Years of experience",
-    "support": "Support available"
+    "subtitle": "Statistics from the professional journey of Gaëtan Edouard Ekoro",
+    "projects": "Flagship projects built",
+    "clients": "Engineering team led (developers)",
+    "experience": "Years of specialization",
+    "support": "NOC service availability"
   },
   "testimonials": {
-    "heading": "What my clients say",
-    "subtitle": "Testimonials from professionals I've had the pleasure of collaborating with",
-    "cta": "Want to work together?",
+    "heading": "Recommendations & Feedback",
+    "subtitle": "Feedback from collaborators and project partners",
+    "cta": "Want to collaborate?",
     "contact": "Contact me",
     "list": [
       {
-        "name": "Dr. Marie Kouam",
-        "role": "Medical Director, EKOSERX",
-        "image": "https://ui-avatars.com/api/?name=Marie+Kouam&background=06b6d4&color=fff&size=128",
+        "name": "LEEVLONG Medical Team",
+        "role": "Healthcare Partner",
+        "image": "https://ui-avatars.com/api/?name=Leev+Long&background=06b6d4&color=fff&size=128",
         "companyLogo": "/assets/logos/ekose.svg",
-        "content": "Gaetan developed an exceptional teleconsultation platform. His technical expertise and understanding of medical needs were decisive for our success.",
+        "content": "Gaëtan designed a highly reliable cardiac telemonitoring platform. His integration of BLE medical IoT and the Flutter app is remarkable.",
         "rating": 5
       },
       {
-        "name": "Jean-Paul Mbida",
-        "role": "CEO, Mega-Ique Digital",
-        "image": "https://ui-avatars.com/api/?name=Jean+Mbida&background=3b82f6&color=fff&size=128",
+        "name": "Mega-Ique Digital",
+        "role": "Engineering Direction",
+        "image": "https://ui-avatars.com/api/?name=Mega+Ique&background=3b82f6&color=fff&size=128",
         "companyLogo": "/assets/logos/partner-generic.svg",
-        "content": "The WooCommerce-Odoo synchronization API developed by Gaetan transformed our workflow. Performance, reliability and excellent support.",
-        "rating": 5
-      },
-      {
-        "name": "Sarah Nkolo",
-        "role": "Product Manager, InterPay",
-        "image": "https://ui-avatars.com/api/?name=Sarah+Nkolo&background=8b5cf6&color=fff&size=128",
-        "companyLogo": "/assets/logos/partner-generic.svg",
-        "content": "A passionate and rigorous developer. The payment system he created is robust, secure and easy to maintain. I highly recommend him!",
+        "content": "His work on Next.js 15 application optimization and Docker microservices architecture boosted performance by 25%.",
         "rating": 5
       }
     ]
@@ -502,8 +469,7 @@
     "close": "Close accessibility options",
     "highContrast": "High contrast",
     "highContrastDesc": "Improves text readability",
-    "reducedMotion": "Reduced motion",
-    "reducedMotionDesc": "Reduces animations for sensitive users",
+    "reducedMotion": "Reduces animations for sensitive users",
     "fontSize": "Font size",
     "shortcuts": "Keyboard shortcuts",
     "shortcutContrast": "Toggle high contrast",
@@ -524,7 +490,7 @@
     "needsImprovement": "Needs improvement"
   },
   "common": {
-    "hi": "Hi, I'm Gaëtan!",
+    "hi": "Hi, I'm Gaëtan Edouard Ekoro!",
     "view_all": "View all",
     "send": "Send",
     "sending": "Sending...",

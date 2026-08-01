@@ -35,15 +35,15 @@ const HamburgerMenu: React.FC<HamburgerMenuProps> = ({ links }) => {
       className="md:hidden top-5 right-5 absolute w-60 z-[999] flex flex-col items-end gap-2 notranslate"
       translate="no"
     >
-      <motion.button
-        className="w-[3.5rem] h-[3.5rem] glass border border-white/20 dark:border-white/10 shadow-2xl rounded-2xl flex items-center justify-center"
+      <motion.div
+        className="w-[3.5rem] h-[3.5rem] glass border border-white/20 dark:border-white/10 shadow-2xl rounded-2xl flex items-center justify-center cursor-pointer"
         variants={menuTrigger}
         initial="visible"
         whileTap="tap"
         whileHover="hover"
       >
         <Hamburger toggled={isOpen} toggle={setIsOpen} size={24} color="currentColor" />
-      </motion.button>
+      </motion.div>
 
       <AnimatePresence>
         {isOpen && (

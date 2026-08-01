@@ -1,16 +1,16 @@
 import { Link } from './types';
 
 export const personalInfo = {
-  name: 'Gaëtan Ekoro',
-  title: 'Data & Software Engineer',
+  name: 'Gaëtan Edouard Ekoro',
+  title: 'Software Engineer | Full Stack Developer',
   email: 'ekorogaetan5@gmail.com',
-  phone: '+237 6 93 81 37 01 / 6 75 48 28 47',
-  location: 'Douala, Ndogbong-Playboy',
+  phone: '+237 693 813 701',
+  location: 'Douala, Cameroun',
   github: 'https://github.com/Gaetan5',
-  linkedin: 'https://www.linkedin.com/in/gaetan-x-ekoro-56z',
+  linkedin: 'https://linkedin.com/in/gaetan-x-ekoro-56z',
   twitter: 'https://x.com/Gaetan5',
-  cvPath: '/Gaetan Ekoro CV 1.pdf',
-  cvFileName: 'Gaetan Ekoro CV 1.pdf',
+  cvPath: '/gaetan_edouard_ekoro_software_engineer_fr.pdf',
+  cvFileName: 'gaetan_edouard_ekoro_software_engineer_fr.pdf',
 };
 
 export const links: Link[] = [

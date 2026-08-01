@@ -124,8 +124,10 @@ const Projects = React.memo(function Projects() {
                     </div>
 
                     <p
-                      className={`text-sm mb-4 line-clamp-2 transition-colors duration-300 font-medium ${
-                        isFeatured ? 'text-slate-200' : 'text-slate-600 dark:text-slate-400'
+                      className={`text-sm mb-4 transition-colors duration-300 font-medium ${
+                        isFeatured
+                          ? 'line-clamp-4 text-slate-200'
+                          : 'line-clamp-3 text-slate-600 dark:text-slate-400'
                       }`}
                     >
                       {project.description}
